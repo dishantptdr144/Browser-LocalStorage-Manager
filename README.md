@@ -29,7 +29,7 @@
 
 ## 📸 Preview
 
-Add your screenshots here.
+![Main UI](https://res.cloudinary.com/ds2cc1ydm/image/upload/v1782143022/Screenshot_2026-06-22_210913_cxgqae.png)
 
 ```text
 LocalStorage Manager
