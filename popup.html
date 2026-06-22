@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Ninja LocalStorage Manager</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="header-title">
+            <img src="icons/icon.png">
+            <div>
+                <h2>Local Storage Manager</h2>
+                <span id="website">Loading...</span>
+            </div>
+        </div>
+
+        <span id="count">0 Items</span>
+
+    </div>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search Storage Items..."
+        >
+
+        <button id="refresh">
+            🔄
+        </button>
+    </div>
+
+    <div class="actions">
+        <button id="exportBtn">
+            Export JSON
+        </button>
+
+        <button id="clearBtn">
+            Clear Storage
+        </button>
+    </div>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Key</th>
+                    <th>Value</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="storageTable"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>

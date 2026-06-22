@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    width:800px;
+    min-height:600px;
+    background:#12111f;
+    color:white;
+    font-family:Segoe UI;
+}
+
+.container{
+    padding:15px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.header-title{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.header-title img{
+    width:40px;
+    height:40px;
+}
+
+.header-title h2{
+    color:#8c7bff;
+}
+
+#website{
+    display:block;
+    color:#bdbdbd;
+    font-size:12px;
+    margin-top:2px;
+}
+
+#count{
+    background:#8c7bff;
+    padding:6px 12px;
+    border-radius:20px;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.search-box input{
+    flex:1;
+    padding:12px;
+    background:#1b1a2d;
+    border:1px solid #8c7bff;
+    border-radius:8px;
+    color:white;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+button{
+    border:none;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#refresh{
+    background:#8c7bff;
+}
+
+#exportBtn{
+    background:#2563eb;
+}
+
+#clearBtn{
+    background:#ef4444;
+}
+
+.table-container{
+    max-height:450px;
+    overflow:auto;
+    border:1px solid #2c2a44;
+    border-radius:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#1b1a2d;
+}
+
+th,td{
+    padding:12px;
+    text-align:left;
+}
+
+td{
+    border-top:1px solid #2c2a44;
+}
+
+.value{
+    max-width:350px;
+    overflow:hidden;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+}
+
+.copy{
+    background:#22c55e;
+}
+
+.edit{
+    background:#f59e0b;
+}
+
+.delete{
+    background:#ef4444;
+}
+
+.action-btn{
+    margin-right:5px;
+    padding:6px 10px;
+}

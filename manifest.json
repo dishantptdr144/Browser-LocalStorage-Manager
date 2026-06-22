@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Ninja LocalStorage Manager",
+  "version": "1.0",
+  "description": "View, search, edit, delete and export website local storage data.",
+
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "tabs"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "icons": {
+    "128": "icons/icon.png"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.png"
+  }
+}
