@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/YOUR_USERNAME/YOUR_REPO?style=for-the-badge">
-  <img src="https://img.shields.io/github/issues/YOUR_USERNAME/YOUR_REPO?style=for-the-badge">
+  <img src="https://img.shields.io/github/stars/dishantptdr144/Browser-LocalStorage-Manager?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/dishantptdr144/Browser-LocalStorage-Manager?style=for-the-badge">
+  <img src="https://img.shields.io/github/issues/dishantptdr144/Browser-LocalStorage-Manager?style=for-the-badge">
   <img src="https://img.shields.io/badge/Chrome-Extension-blue?style=for-the-badge">
 </p>
 
