@@ -1,58 +1,83 @@
-# Ninja LocalStorage Manager
+# 🚀 Ninja LocalStorage Manager
 
-A modern Chrome Extension for viewing, searching, editing, deleting, and exporting website Local Storage data.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=8C7BFF&center=true&vCenter=true&width=700&lines=Modern+LocalStorage+Manager;View+%7C+Edit+%7C+Delete+%7C+Export;Built+for+Developers+and+Power+Users" alt="Typing SVG" />
+</p>
 
-## Features
-
-* View all Local Storage keys and values
-* Search storage items instantly
-* Copy values to clipboard
-* Edit existing Local Storage values
-* Delete individual keys
-* Clear all Local Storage data
-* Export Local Storage as JSON
-* Displays current website domain
-* Modern dark theme UI
-* Fast and lightweight
-
-## Installation
-
-1. Download or clone this repository.
-2. Open Chrome and navigate to:
-
-```
-chrome://extensions
-```
-
-3. Enable **Developer Mode**.
-4. Click **Load unpacked**.
-5. Select the extension folder.
-
-## Usage
-
-1. Open any website.
-2. Click the extension icon.
-3. Browse Local Storage entries.
-4. Use:
-
-   * 📋 Copy value
-   * ✏️ Edit value
-   * 🗑️ Delete key
-5. Export data as JSON if needed.
-
-## Permissions
-
-* `activeTab`
-* `scripting`
-* `downloads`
-* `tabs`
-
-These permissions are required to access Local Storage from the active website and export data.
-
-## Version
-
-Current Version: **1.0**
+<p align="center">
+  <img src="https://img.shields.io/github/stars/YOUR_USERNAME/YOUR_REPO?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/YOUR_USERNAME/YOUR_REPO?style=for-the-badge">
+  <img src="https://img.shields.io/github/issues/YOUR_USERNAME/YOUR_REPO?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Chrome-Extension-blue?style=for-the-badge">
+</p>
 
 ---
 
-Made with ❤️ by Ninja Services
+## ✨ Features
+
+* 🔍 Search Local Storage Data
+* 📋 Copy Values
+* ✏️ Edit Values
+* 🗑️ Delete Keys
+* 🧹 Clear Storage
+* 📤 Export JSON
+* 🌐 Website Domain Detection
+* 🎨 Modern Dark UI
+* ⚡ Fast & Lightweight
+
+---
+
+## 📸 Preview
+
+Add your screenshots here.
+
+```text
+LocalStorage Manager
+├── View Storage
+├── Edit Values
+├── Delete Keys
+├── Export JSON
+└── Clear Storage
+```
+
+---
+
+## 🛠️ Installation
+
+1. Download this repository.
+2. Open:
+
+```text
+chrome://extensions
+```
+
+3. Enable **Developer Mode**
+4. Click **Load Unpacked**
+5. Select the extension folder
+
+---
+
+## 🚀 Tech Stack
+
+* HTML
+* CSS
+* JavaScript
+* Chrome Extensions API
+
+---
+
+## 👨‍💻 Author
+
+**Dishant Patidar**
+
+Founder of Ninja Projects
+
+Focused on developing powerful tools, browser extensions, automation systems, and developer-focused solutions.
+
+⚡ Build. Improve. Repeat.
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub.
